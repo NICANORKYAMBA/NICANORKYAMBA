@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nicanor Kyamba — Cloud & DevOps Engineer. 12 of 12 AWS certifications, 3 Google Cloud certifications, 34 Credly badges." width="100%"/>
+<img src="assets/banner.svg" alt="Nicanor Kyamba — Cloud Infrastructure & DevOps Engineer. AWS Golden Jacket: 12 of 12 AWS certifications, 3 Google Cloud certifications, 34 Credly badges." width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=39D98A&center=true&vCenter=true&width=700&lines=Platform+Lead+%E2%80%94+12+microservices+on+EKS+with+GitOps;Terraform+on+AWS+%E2%80%94+417+resources%2C+zero+drift;AI+SaaS+on+Amazon+Bedrock%2C+in+production;Open+to+Cloud%2C+DevOps+%26+Platform+roles" alt="Platform Lead for 12 microservices on EKS with GitOps; Terraform on AWS with 417 resources at zero drift; AI SaaS on Amazon Bedrock in production; open to Cloud, DevOps and Platform roles"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=39D98A&center=true&vCenter=true&width=700&lines=Cloud+Infrastructure+%26+DevOps+Engineer+%C2%B7+AWS+Golden+Jacket;95%2C000+requests+a+day+at+launch%2C+zero+application+5xx;12+microservices+on+Amazon+EKS%2C+shipped+with+GitOps;51-second+database+failover+in+a+live+DR+drill;Open+to+DevOps%2C+DevSecOps+%26+Cloud+Infrastructure+roles" alt="Cloud Infrastructure and DevOps Engineer and AWS Golden Jacket holder; 95,000 requests a day at launch with zero application 5xx errors; 12 microservices on Amazon EKS shipped with GitOps; 51-second database failover in a live DR drill; open to DevOps, DevSecOps and Cloud Infrastructure roles"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTQgOWg0djExSDR6TTYgMy41YTIuMjUgMi4yNSAwIDEgMSAwIDQuNSAyLjI1IDIuMjUgMCAwIDEgMC00LjV6TTEwIDloMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIwaC00di00LjhjMC0xLjE1LS4wMi0yLjYyLTEuNi0yLjYyLTEuNiAwLTEuODUgMS4yNS0xLjg1IDIuNTRWMjBIMTB6Ii8+PC9zdmc+)](https://www.linkedin.com/in/nicanor-kyamba-36b362158/)
 [![Credly](https://img.shields.io/badge/Credly_·_34_badges-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTEyIDJsMi40IDEuOCAzLS4xLjkgMi45IDIuNCAxLjgtMSAyLjggMSAyLjgtMi40IDEuOC0uOSAyLjktMy0uMUwxMiAyMC40bC0yLjQtMS44LTMgLjEtLjktMi45LTIuNC0xLjggMS0yLjgtMS0yLjggMi40LTEuOC45LTIuOSAzIC4xek0xMC42IDE0LjZsLTIuNS0yLjUtMS40IDEuNCAzLjkgMy45IDYuOC02LjgtMS40LTEuNHoiLz48L3N2Zz4=)](https://www.credly.com/users/nicanor-kyamba)
@@ -12,11 +12,11 @@
 
 ## `$ cat about.md`
 
-I'm a **Cloud & DevOps Engineer** at [Kitsilano Technologies](https://kitstek.com), an AWS Advanced Partner in Nairobi. I lead production platforms, from Kubernetes and GitOps to Terraform, security and cost, for products and clients across East Africa, and I write a lot of the software that runs on them: multi-tenant AI products, a video-streaming service, recruitment tooling.
+I'm a **Cloud Infrastructure & DevOps Engineer** at [Kitsilano Technologies](https://kitstek.com), an AWS Advanced Partner in Nairobi, and an **AWS Golden Jacket** holder (all 12 active AWS certifications). I lead production platforms, from Kubernetes and GitOps to Terraform, security and cost, for products and clients across East Africa, and I write a lot of the software that runs on them: multi-tenant AI products, a video-streaming service, recruitment tooling.
 
 What people get when they work with me: infrastructure that matches what's in git, security that pages on real threats, recovery targets that are written down and designed for, and documentation good enough to hand over.
 
-<img src="assets/impact.svg" alt="3,690+ commits on 7 production systems; 417 AWS resources in Terraform at zero drift; 12 microservices on EKS shipped with GitOps; threat detection across 4 client AWS accounts." width="100%"/>
+<img src="assets/impact.svg" alt="95,000 requests a day at launch with zero application 5xx errors; 417 AWS resources in Terraform at zero drift; 12 microservices on EKS shipped with GitOps; 51-second database failover in a live DR drill." width="100%"/>
 
 ## `$ ls ~/work --flagship`
 
@@ -37,22 +37,24 @@ DukQa is a B2C logistics product for East Africa. I led the production platform:
 
 ### ☁️ Vendor platform on AWS · fully in Terraform
 
-> **Role** Infrastructure owner · **Period** Apr 2026 – present · **Scale** 619 resources across 2 accounts, 401 of 409 commits
+> **Role** Infrastructure owner · **Period** Apr 2026 – present · **Scale** live in Kenya at 95,000 requests a day; Uganda, Tanzania, Rwanda and DR written and ready to deploy
 
 A containerised vendor platform for an East African beverage group, across staging and production accounts. I wrote the Terraform and run the platform.
 
 <img src="assets/arch-aws-platform.svg" alt="AWS vendor platform: CloudFront with WAF, ALB and API Gateway, ECS Fargate on Graviton and Lambda, RDS MySQL through RDS Proxy, ElastiCache, SQS, EventBridge and SES; GuardDuty, Inspector, AWS Config and CloudTrail alarms; Datadog, CloudWatch and X-Ray. Terraform: one country stack, staging at 417 resources with zero drift, production at 202, encrypted state backup in a second region, 30-minute RTO and 15-minute RPO." width="100%"/>
 
 - **Brought a live estate under code:** 417 staging resources at **zero drift**, including resources others built by hand, adopted without disturbing their live testing; 202 resources in production
-- **One stack, many countries:** everything a country runs is written once and deployed through thin per-environment roots, ready for expansion beyond Kenya
-- **Recovery designed, not hoped for:** DR position written against a **30-minute RTO / 15-minute RPO**, with state and configuration backed up encrypted to a second region
-- **Operated, not just built:** Datadog monitor audits and DB monitoring, RDS Proxy cutover, Redis scaling, credential rotation, cost anomaly detection and weekly reporting
+- **Launched clean:** 82,000–95,000 requests a day with **zero application 5xx errors**, and p99 response time improving from 1.19 s to 0.29 s as traffic grew
+- **One stack, many countries:** everything a country runs is written once (667 Terraform resource blocks); Kenya is live, and Uganda, Tanzania, Rwanda and a DR region are ready to deploy through thin per-environment roots
+- **Recovery proven, not hoped for:** three DR drills on the live platform: **51-second database failover**, recovery from a simulated availability-zone outage in **86 seconds**, point-in-time restores in under 14 minutes; 13 production runbooks for on-call
+- **Watched and paged:** **80 Datadog monitors and 73 CloudWatch alarms**, all in Terraform, a Route 53 uptime check from three continents and **Datadog On-Call paging** for 17 critical alerts; 502 errors taken from 0.16% of requests to zero
+- **Operated, not just built:** RDS Proxy cutover, Redis scaling, automated credential rotation, cost anomaly detection and weekly reporting
 
 `Terraform` `ECS Fargate` `Graviton` `RDS Proxy` `WAF` `Datadog` `GitHub Actions`
 
 ### 🤖 RibboAI · multi-tenant AI customer support
 
-> **Role** Full-stack & AI engineer · **Period** Nov 2025 – Sep 2026 · **Scale** 1,460+ commits
+> **Role** Lead developer & cloud engineer · **Period** Nov 2025 – present · **Scale** multi-tenant SaaS on AWS
 
 Businesses train an AI agent on their own documents and websites, embed it on their site or in WhatsApp, and hand conversations to a human when needed.
 
@@ -62,7 +64,7 @@ Businesses train an AI agent on their own documents and websites, embed it on th
 - **Live agent handoff** and **LLM-driven conversational onboarding**, with persistent assistant sessions and an audit trail
 - **Security and privacy by default:** a Bedrock model allowlist (unapproved models are refused), a PII anonymisation design for other providers, Swahili-aware privacy detection (*jina, simu, nambari*), and a fix for unverified cross-visitor chat resume
 - **Billing that adds up:** subscriptions, credits and renewals credited to the right organisation; MRR / ARR in the admin overview
-- **Moved hosting from Vercel to AWS** and wrote the migration and operations guide
+- **Moved hosting from Vercel to AWS** (EC2 behind CloudFront), then moved servers closer to the models and users: chat replies from 2.5–7.8 s to **1.7–4.6 s**, conversation reads from ~800 ms to **under 210 ms**
 
 `Next.js` `TypeScript` `Amazon Bedrock` `LangChain` `Pinecone` `Firebase` `Cypress`
 
@@ -127,7 +129,8 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 - **Fixed a SAP backup bucket that had never deleted anything:** with versioning on, every retention delete only wrote a delete marker, so 1.7 TB across 95 M objects was growing 632 GB a month. Traced it, proved it against CloudWatch object counts, purged the 58% that was dead data and made retention real
 - **HANA backup pipeline:** archives verified before upload (every gzip CRC plus file count), Glacier Instant Retrieval, cross-region replication to Deep Archive, SNS alerts and a daily missing-backup check
 - **HANA out-of-memory outage:** RCA, a 40 GB allocation limit agreed with the SAP partner, a weekly restart gated on all services GREEN, and memory alerting
-- Graceful HANA stop/start scheduling with SSM Automation; **cost investigations** reconciling invoice, budget and estimate; RCAs, runbooks and weekly client reports
+- **SUSE Linux administration:** kernel and security patching through Systems Manager with coordinated HANA shutdown, rollback AMIs and verified recovery, and an online `xfs_growfs` that recovered 100 GB of unusable disk
+- Graceful HANA stop/start scheduling with SSM Automation; **cost investigations** that cut a client's backup costs by 94%; RCAs, runbooks and weekly client reports
 
 `SAP HANA` `SUSE` `S3 Lifecycle` `SSM Automation` `EventBridge` `Lambda` `Cost Explorer`
 
@@ -169,7 +172,9 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 ## `$ cat certifications.yml`
 
-<img src="assets/certifications.svg" alt="Certifications: all 12 active AWS certifications: Professional (Solutions Architect, DevOps Engineer, Generative AI Developer), Specialty (Security, Advanced Networking), Associate (Solutions Architect, Developer, CloudOps Engineer, Data Engineer, Machine Learning Engineer), Foundational (Cloud Practitioner, AI Practitioner). Google Cloud Professional Cloud Architect, Professional Cloud DevOps Engineer, Associate Cloud Engineer. KCNA. Microsoft SC-900 and MS-900. Cisco Ethical Hacker." width="100%"/>
+<img src="assets/golden-jacket.png" alt="AWS Golden Jacket, awarded December 2026: all 12 active AWS certifications held at the same time. Professional: Solutions Architect, DevOps Engineer, Generative AI Developer. Specialty: Security, Advanced Networking. Associate: Solutions Architect, Developer, CloudOps Engineer, Data Engineer, Machine Learning Engineer. Foundational: Cloud Practitioner, AI Practitioner." width="100%"/>
+
+<img src="assets/certifications.svg" alt="Other certifications: Google Cloud Professional Cloud Architect, Professional Cloud DevOps Engineer and Associate Cloud Engineer; CNCF Kubernetes and Cloud Native Associate (KCNA); Microsoft SC-900 and MS-900; Cisco Ethical Hacker." width="100%"/>
 
 <div align="center"><sub>Verify every badge on <a href="https://www.credly.com/users/nicanor-kyamba">Credly</a>.</sub></div>
 
@@ -215,7 +220,7 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 ## `$ git log --career`
 
-<img src="assets/career.svg" alt="Career timeline. Work: Cloud Engineer at Kitsilano Technologies (AWS Advanced Partner, Nairobi) since January 2025; Full-Stack Engineer at NW Plus TV, June 2024 to July 2026. Learning: Bachelor of Technology in Surveying Technology, Technical University of Kenya, completed November 2022; ALX Software Engineering programme 2022 to 2023; HNG12 internship (DevOps and backend) January to February 2025; BSc Computer Science at the University of the People since January 2026. Milestones: first AWS certification October 2023; AWS Solutions Architect Professional and Google Cloud Professional Cloud Architect December 2025; all 12 AWS certifications June 2026. Now: preparing for CKAD, writing about the road to 12 AWS certifications, studying computer science." width="100%"/>
+<img src="assets/career.svg" alt="Career timeline. Work: Cloud Infrastructure and DevOps Engineer at Kitsilano Technologies (AWS Advanced Partner, Nairobi) since January 2025; Full-Stack Engineer at NW Plus TV, June 2024 to July 2026. Learning: Bachelor of Technology in Surveying Technology, Technical University of Kenya, completed November 2022; ALX Software Engineering programme 2022 to 2023; HNG12 internship (DevOps and backend) January to February 2025; BSc Computer Science at the University of the People since January 2026. Milestones: first AWS certification October 2023; AWS Solutions Architect Professional and Google Cloud Professional Cloud Architect December 2025; all 12 AWS certifications June 2026. Now: preparing for CKAD, writing about the road to 12 AWS certifications, studying computer science." width="100%"/>
 
 ## `$ gh stats`
 
@@ -231,7 +236,7 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 <div align="center">
 
-**🟢 Open to Cloud, DevOps and Platform Engineering roles: full-time, contract or freelance.**<br/>
+**🟢 Open to DevOps, DevSecOps, Cloud Infrastructure and Cloud Engineering roles: full-time, contract or freelance.**<br/>
 Remote, hybrid or on-site · Nairobi, Kenya · EAT (GMT+3)
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTQgOWg0djExSDR6TTYgMy41YTIuMjUgMi4yNSAwIDEgMSAwIDQuNSAyLjI1IDIuMjUgMCAwIDEgMC00LjV6TTEwIDloMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIwaC00di00LjhjMC0xLjE1LS4wMi0yLjYyLTEuNi0yLjYyLTEuNiAwLTEuODUgMS4yNS0xLjg1IDIuNTRWMjBIMTB6Ii8+PC9zdmc+)](https://www.linkedin.com/in/nicanor-kyamba-36b362158/)

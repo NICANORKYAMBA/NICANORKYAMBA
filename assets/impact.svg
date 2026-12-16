@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="132" viewBox="0 0 1000 132" role="img" aria-label="Impact: 3,690+ commits on 7 production systems; 417 AWS resources under Terraform at zero drift; 12 microservices on Amazon EKS with GitOps; threat detection across 4 client AWS accounts.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="132" viewBox="0 0 1000 132" role="img" aria-label="Impact: 95,000 requests a day at launch with zero application 5xx errors; 417 AWS resources under Terraform at zero drift; 12 microservices on Amazon EKS with GitOps; 51-second database failover in a live disaster recovery drill.">
   <defs>
     <style>
       text { font-family: 'JetBrains Mono','Fira Code',SFMono-Regular,Consolas,'Liberation Mono',monospace; }
@@ -10,10 +10,10 @@
   </defs>
   <rect x="1" y="1" width="235" height="130" rx="12" class="tile"/>
   <rect x="1" y="1" width="4" height="130" rx="2" fill="#39d98a"/>
-  <text x="22" y="52" class="num">3,690+</text>
-  <text x="22" y="80" class="lbl">commits on production</text>
-  <text x="22" y="98" class="lbl">systems</text>
-  <text x="22" y="118" class="sub">7 SYSTEMS · 2024–2026</text>
+  <text x="22" y="52" class="num">95K</text>
+  <text x="22" y="80" class="lbl">requests a day at launch,</text>
+  <text x="22" y="98" class="lbl">zero application 5xx</text>
+  <text x="22" y="118" class="sub">P99 1.19 S → 0.29 S</text>
 
   <rect x="255" y="1" width="235" height="130" rx="12" class="tile"/>
   <rect x="255" y="1" width="4" height="130" rx="2" fill="#39d98a"/>
@@ -31,8 +31,8 @@
 
   <rect x="763" y="1" width="235" height="130" rx="12" class="tile"/>
   <rect x="763" y="1" width="4" height="130" rx="2" fill="#39d98a"/>
-  <text x="784" y="52" class="num">4</text>
-  <text x="784" y="80" class="lbl">client AWS accounts</text>
-  <text x="784" y="98" class="lbl">with threat detection</text>
-  <text x="784" y="118" class="sub">GUARDDUTY → LAMBDA → SNS</text>
+  <text x="784" y="52" class="num">51 s</text>
+  <text x="784" y="80" class="lbl">database failover in</text>
+  <text x="784" y="98" class="lbl">a live DR drill</text>
+  <text x="784" y="118" class="sub">AZ OUTAGE RECOVERED IN 86 S</text>
 </svg>

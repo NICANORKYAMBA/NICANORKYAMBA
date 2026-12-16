@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Nicanor Kyamba — Cloud &amp; DevOps Engineer. 12 of 12 AWS certifications, 3 Google Cloud certifications, 34 Credly badges.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Nicanor Kyamba — Cloud Infrastructure &amp; DevOps Engineer. AWS Golden Jacket: 12 of 12 AWS certifications, 3 Google Cloud certifications, 34 Credly badges.">
   <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b37a24"/><stop offset="0.5" stop-color="#e8b446"/><stop offset="0.65" stop-color="#ffe496"/><stop offset="1" stop-color="#e8b446"/></linearGradient>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b110d"/>
       <stop offset="1" stop-color="#050806"/>
@@ -33,14 +34,14 @@
 
   <text x="80" y="54" class="mono prompt">~/nicanor <tspan class="dim">❯</tspan> whoami</text>
   <text x="80" y="112" class="mono name">NICANOR KYAMBA</text>
-  <text x="80" y="148" class="mono role">Cloud &amp; DevOps Engineer <tspan class="dim">·</tspan> Software Engineer</text>
-  <text x="80" y="180" class="mono text">AWS · Google Cloud · Kubernetes · Terraform · Platform security · FinOps</text>
+  <text x="80" y="148" class="mono role">Cloud Infrastructure &amp; DevOps Engineer <tspan class="dim">·</tspan> Software Engineer</text>
+  <text x="80" y="180" class="mono text">AWS · Kubernetes · Terraform · DevSecOps · Observability · Google Cloud</text>
 
   <!-- verified headline numbers -->
   <g class="mono">
-    <rect x="56" y="222" width="250" height="96" rx="12" fill="#133D17" fill-opacity="0.45" stroke="#39d98a" stroke-opacity="0.3"/>
-    <text x="80" y="266" class="num">12 / 12</text>
-    <text x="80" y="296" class="lbl">AWS CERTS · ALL ACTIVE</text>
+    <rect x="56" y="222" width="250" height="96" rx="12" fill="#2a1f0a" fill-opacity="0.75" stroke="#e8b446" stroke-opacity="0.65"/>
+    <text x="80" y="266" class="num" fill="url(#gold)" style="fill:url(#gold)">12 / 12</text>
+    <text x="80" y="296" class="lbl" style="fill:#e8b446">AWS GOLDEN JACKET</text>
 
     <rect x="326" y="222" width="250" height="96" rx="12" fill="#133D17" fill-opacity="0.45" stroke="#39d98a" stroke-opacity="0.3"/>
     <text x="350" y="266" class="num">3</text>
