@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Preview or choose the DarkMint Matrix screensaver variant. The entries are created by fx-on.
+#   saver-pick                 show which one is active
+#   saver-pick preview clock   watch a variant in a window (q or Esc closes it)
+#   saver-pick clock           make it the screensaver (classic | clock | smooth)
+set -euo pipefail
+dir=~/.local/share/applications/screensavers
+file() { case "$1" in
+  classic) echo darkmint-matrix ;;
+  clock)   echo darkmint-matrix-clock ;;
+  smooth)  echo darkmint-matrix-smooth ;;
+  *) echo "unknown variant '$1' (classic, clock, smooth)" >&2; exit 2 ;;
+esac; }
+
+if [ $# -eq 0 ]; then
+  echo "active: $(xfconf-query -c xfce4-screensaver -p /saver/themes/list | grep screensavers- | sed 's/screensavers-//')"
+  echo "variants: classic (the original), clock, smooth"
+  exit 0
+fi
+
+if [ "$1" = preview ]; then
+  f=$dir/$(file "${2:-classic}").desktop
+  [ -e "$f" ] || ~/.local/bin/fx-on
+  # Same command as the screensaver, in a window instead of the full screen.
+  cmd=$(sed -n 's/^Exec=//p' "$f" | sed 's/ -root / -window -geometry 1280x800 /')
+  echo "previewing ${2:-classic}: press q or Esc in the window to close it"
+  eval "exec $cmd"
+fi
+
+name=$(file "$1")
+[ -e "$dir/$name.desktop" ] || ~/.local/bin/fx-on
+xfconf-query -c xfce4-screensaver -p /saver/mode -s 2
+xfconf-query -c xfce4-screensaver -p /saver/themes/list -t string -s "screensavers-$name" -a
+echo "screensaver is now: $1 ($name)"
