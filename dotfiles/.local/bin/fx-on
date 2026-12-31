@@ -10,19 +10,20 @@ fi
 # Keep the DarkMint Matrix screensaver. xfce4-screensaver 4.20.3 (30 Dec 2026) regenerated
 # ~/.local/share/applications/screensavers/ and dropped this entry, so the screensaver fell
 # back to the floating XFCE logos. Put it back if it's missing; never overwrite it.
-# Three DarkMint Matrix entries; the original is the default. `saver-pick` switches between them.
-G=/usr/libexec/xscreensaver/glmatrix
-add_saver() {  # add_saver <file name> <Name> <Comment> <glmatrix options>
-  local f=~/.local/share/applications/screensavers/$1.desktop
-  [ -e "$f" ] || [ ! -x "$G" ] && return
-  mkdir -p "$(dirname "$f")"
-  printf '%s\n' '[Desktop Entry]' "Name=$2" "Comment=$3" "Exec=$G -root $4" "TryExec=$G" \
-    StartupNotify=false Terminal=false Type=Application 'Categories=Screensaver;' 'OnlyShowIn=XFCE;' \
-    Hidden=true > "$f"
-}
-add_saver darkmint-matrix "DarkMint Matrix" "Green 3D matrix rain" \
-  "-density 40 -speed 0.8 -mode matrix -fog -waves -rotate"
-add_saver darkmint-matrix-clock "DarkMint Matrix Clock" "Matrix rain that spells out the time, 60 fps" \
-  "-density 40 -speed 0.8 -mode matrix -fog -waves -rotate -clock -timefmt %H:%M -delay 16000"
-add_saver darkmint-matrix-smooth "DarkMint Matrix Smooth" "Denser matrix rain at 60 fps" \
-  "-density 60 -speed 0.8 -mode matrix -fog -waves -rotate -delay 16000"
+saver=~/.local/share/applications/screensavers/darkmint-matrix.desktop
+if [ ! -e "$saver" ] && [ -x /usr/libexec/xscreensaver/glmatrix ]; then
+  mkdir -p "$(dirname "$saver")"
+  cat > "$saver" <<'EOF'
+[Desktop Entry]
+Name=DarkMint Matrix
+Comment=Green 3D matrix rain
+Exec=/usr/libexec/xscreensaver/glmatrix -root -density 40 -speed 0.8 -mode matrix -fog -waves -rotate
+TryExec=/usr/libexec/xscreensaver/glmatrix
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=Screensaver;
+OnlyShowIn=XFCE;
+Hidden=true
+EOF
+fi
