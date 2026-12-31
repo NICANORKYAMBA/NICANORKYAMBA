@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch the screensaver themes folder for the DarkMint Matrix entry
+
+[Path]
+PathChanged=%h/.local/share/applications/screensavers
+Unit=darkmint-saver-guard.service
+
+[Install]
+WantedBy=default.target

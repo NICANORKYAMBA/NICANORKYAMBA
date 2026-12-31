@@ -7,23 +7,6 @@ pgrep -x picom >/dev/null || picom --config ~/.config/picom/picom.conf -b
 if command -v conky >/dev/null && ! pgrep -x conky >/dev/null; then
   conky -c ~/.config/conky/darkmint.conf -d -p 2 >/dev/null 2>&1
 fi
-# Keep the DarkMint Matrix screensaver. xfce4-screensaver 4.20.3 (30 Dec 2026) regenerated
-# ~/.local/share/applications/screensavers/ and dropped this entry, so the screensaver fell
-# back to the floating XFCE logos. Put it back if it's missing; never overwrite it.
-saver=~/.local/share/applications/screensavers/darkmint-matrix.desktop
-if [ ! -e "$saver" ] && [ -x /usr/libexec/xscreensaver/glmatrix ]; then
-  mkdir -p "$(dirname "$saver")"
-  cat > "$saver" <<'EOF'
-[Desktop Entry]
-Name=DarkMint Matrix
-Comment=Green 3D matrix rain
-Exec=/usr/libexec/xscreensaver/glmatrix -root -density 40 -speed 0.8 -mode matrix -fog -waves -rotate
-TryExec=/usr/libexec/xscreensaver/glmatrix
-StartupNotify=false
-Terminal=false
-Type=Application
-Categories=Screensaver;
-OnlyShowIn=XFCE;
-Hidden=true
-EOF
-fi
+# Keep the DarkMint Matrix screensaver entry (it has vanished twice). A systemd user path
+# unit, darkmint-saver-guard.path, also restores it whenever the folder changes.
+~/.local/bin/darkmint-saver-restore

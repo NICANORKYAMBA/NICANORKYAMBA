@@ -34,7 +34,7 @@ What it gives you:
 | Notifications | `DarkMint-Notify` theme |
 | Launcher | Rofi on **Super+Space** (apps / windows / ssh / run, Tab to switch) |
 | Shell tools | `ls`→eza icons, `cat`→bat, fzf on Ctrl+R / Ctrl+T, `z` (zoxide), `ff` (fastfetch) — `~/.config/zsh/darkmint-tools.zsh` |
-| Screensaver | DarkMint Matrix (glmatrix), then lock screen. An xfce4-screensaver upgrade can drop its entry from `~/.local/share/applications/screensavers/`; `fx-on` puts it back at login |
+| Screensaver | DarkMint Matrix (glmatrix), then lock screen. An xfce4-screensaver upgrade can drop its entry from `~/.local/share/applications/screensavers/`; `darkmint-saver-restore` puts it back, run by `fx-on` at login and by the `darkmint-saver-guard.path` systemd user unit whenever that folder changes |
 | Boot | DarkMint GRUB theme with green Kali / Windows / UEFI icons and a draining countdown bar; Kali Plymouth splash on black with a breathing green glow (`~/.local/share/darkmint-boot/`, installed by `darkmint-boot-setup`) |
 | Privacy | Hardware privacy key + **Ctrl+Alt+P** shield (dim, mute notifications, hide dashboard); **Ctrl+Alt+U** Windows disguise via kali-undercover |
 | Lock screen | Unlock dialog styled in `gtk.css` by its GTK widget names (`#content_frame`, `#prompt_entry`, `#login_button`, `#panel_window`); green dragon avatar in `~/.face` |

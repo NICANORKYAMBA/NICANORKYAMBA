@@ -1,0 +1,6 @@
+[Unit]
+Description=Restore the DarkMint Matrix screensaver entry if it is missing
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/darkmint-saver-restore

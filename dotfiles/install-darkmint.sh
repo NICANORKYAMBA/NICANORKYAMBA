@@ -75,9 +75,12 @@ k '<Primary><Alt>k' "$HOME/.local/bin/keep-awake"
 # Matrix screensaver
 x xfce4-screensaver /saver/mode int 2
 xfconf-query -c xfce4-screensaver -p /saver/themes/list -n --force-array -t string -s screensavers-darkmint-matrix
+x xfce4-screensaver /saver/theme/name string screensavers-darkmint-matrix
 
 # Resource watch: notifies when CPU or memory stays high, naming the apps responsible
 systemctl --user daemon-reload && systemctl --user enable --now resource-watch.service || true
+# Screensaver guard: puts the DarkMint Matrix entry back the moment it goes missing
+systemctl --user enable --now darkmint-saver-guard.path || true
 
 xfdesktop --reload 2>/dev/null || true
 ~/.local/bin/fx-on || true
