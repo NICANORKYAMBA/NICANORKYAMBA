@@ -74,18 +74,19 @@ Businesses train an AI agent on their own documents and websites, embed it on th
 
 ### 🛡️ helm-platform-charts · platform security, end to end
 
-> **Repo** [NICANORKYAMBA/helm-platform-charts](https://github.com/NICANORKYAMBA/helm-platform-charts) · **Docs** [21 chapters](https://github.com/NICANORKYAMBA/helm-platform-charts/tree/main/docs) · **Releases** 5 signed, v0.1.3 to v0.4.2
+> **Repo** [NICANORKYAMBA/helm-platform-charts](https://github.com/NICANORKYAMBA/helm-platform-charts) · **Docs** [22 chapters](https://github.com/NICANORKYAMBA/helm-platform-charts/tree/main/docs) · **Releases** 5 signed, v0.1.3 to v0.4.2
 
-A Kubernetes platform built the way a regulated company would run it, and written up so someone else can learn it and take it over. Helm library and service charts deployed by Argo CD, then nine security and operations layers on top. Each layer has its own chapter, runbooks, and tests that run against a live cluster.
+A Kubernetes platform built the way a regulated company would run it, and written up so someone else can learn it and take it over. Helm library and service charts deployed by Argo CD, then ten security and operations layers on top. Each layer has its own chapter, runbooks, and tests that run against a live cluster.
 
-<img src="assets/platform-security.svg" alt="helm-platform-charts: 21 chapters, 15 test suites, 5 signed releases. 13 Supply chain: Trivy, SBOM, cosign, SLSA provenance. 14 Policy as code: Kyverno admits only signed images. 15 Secrets: Vault to External Secrets, none in git. 16 In-cluster CI: Tekton, Harbor, Tekton Chains signing. 17 Observability: Prometheus, Grafana, SLOs and error budgets. 18 Runtime security: Falco detections and incident runbooks. 19 Backup and DR: Velero, etcd, tested restore drills. 20 Compliance: CIS benchmark, audit log, encryption at rest. 21 Application security: SAST, SCA, DAST and secret scanning as tested gates." width="100%"/>
+<img src="assets/platform-security.svg" alt="helm-platform-charts: 22 chapters, 17 test suites, 5 signed releases. 13 Supply chain: Trivy, SBOM, cosign, SLSA provenance. 14 Policy as code: Kyverno admits only signed images. 15 Secrets: Vault to External Secrets, none in git. 16 In-cluster CI: Tekton, Harbor, Tekton Chains signing. 17 Observability: Prometheus, Grafana, SLOs and error budgets. 18 Runtime security: Falco detections and incident runbooks. 19 Backup and DR: Velero, etcd, tested restore drills. 20 Compliance: CIS benchmark, audit log, encryption at rest. 21 Application security: SAST, SCA, DAST and secret scanning as tested gates. 22 Logging and SIEM: Loki, Alloy and the audit log, with detections tested against synthetic attacks." width="100%"/>
 
 - **Only signed images run:** CI scans each image, generates an SBOM, signs it with cosign and attaches SLSA provenance. Kyverno refuses anything else at admission
 - **Secrets stay out of git:** Vault is the source, and External Secrets delivers them to the workloads that need them
 - **CIS Kubernetes Benchmark FAILs from 15 to 2**, both recorded as exceptions with an owner, evidence and a review date. Secrets encrypted at rest in etcd, and the API audit log tuned to 83% less noise
 - **Recovery that's proven, not assumed:** etcd and Harbor restores are checked by their own test suites after every drill
+- **A SIEM whose detections are tested:** pod logs, the API audit log and Falco's alerts go to Loki, with credentials redacted on the way in. Nine detections (pod exec, cluster-wide Secret reads, cluster-admin grants, stolen service account tokens) must fire on synthetic attacks and stay quiet on look-alikes, in CI
 
-`Helm` `Argo CD` `Kyverno` `Vault` `Tekton` `Harbor` `Falco` `Velero` `kube-bench`
+`Helm` `Argo CD` `Kyverno` `Vault` `Tekton` `Harbor` `Falco` `Velero` `kube-bench` `Loki` `Grafana Alloy`
 
 <img src="assets/sections/04-selected.svg" alt="04 Selected work: more from production" width="100%"/>
 
