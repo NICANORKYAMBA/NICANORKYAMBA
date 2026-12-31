@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="60" viewBox="0 0 1000 60" role="img" aria-label="05 Principles: how I work">
+  <defs>
+    <style>text{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Consolas,'Liberation Mono',monospace}.n{font-size:15px;font-weight:700;fill:#5dffa8}.t{font-size:21px;font-weight:700;fill:#e3efe6}.g{font-size:11px;fill:#6f9a7a;letter-spacing:1.2px;text-transform:uppercase}</style>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="206" y1="0" x2="878" y2="0"><stop offset="0" stop-color="#39d98a"/><stop offset="1" stop-color="#39d98a" stop-opacity="0"/></linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="60"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <rect x="1" y="1" width="998" height="58" rx="12" fill="#0b110d" stroke="#39d98a" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="1" y="1" width="4" height="58" rx="2" fill="#39d98a"/>
+  <text x="26" y="35.5" class="n">05</text>
+  <text x="60" y="37.5" class="t">Principles</text>
+  <line x1="206" y1="30.0" x2="878" y2="30.0" stroke="url(#fade)" stroke-width="3" filter="url(#glow)" opacity="0.55"/><line x1="206" y1="30.0" x2="878" y2="30.0" stroke="url(#fade)" stroke-width="1.2"/>
+  <text x="976" y="34.0" class="g" text-anchor="end">HOW I WORK</text>
+</svg>
