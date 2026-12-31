@@ -8,6 +8,7 @@
       <value type="string" value="code"/>
       <value type="string" value="flameshot"/>
       <value type="string" value="google-chrome"/>
+      <value type="string" value="Job scan"/>
       <value type="string" value="kiro"/>
       <value type="string" value="needrestart"/>
       <value type="string" value="notify-send"/>
