@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Nicanor Kyamba — Cloud Infrastructure & DevOps Engineer. AWS Golden Jacket: 12 of 12 AWS certifications, 3 Google Cloud certifications, 34 Credly badges." width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=39D98A&center=true&vCenter=true&width=700&lines=Cloud+Infrastructure+%26+DevOps+Engineer+%C2%B7+AWS+Golden+Jacket;95%2C000+requests+a+day+at+launch%2C+zero+application+5xx;12+microservices+on+Amazon+EKS%2C+shipped+with+GitOps;51-second+database+failover+in+a+live+DR+drill;Open+to+DevOps%2C+DevSecOps+%26+Cloud+Infrastructure+roles" alt="Cloud Infrastructure and DevOps Engineer and AWS Golden Jacket holder; 95,000 requests a day at launch with zero application 5xx errors; 12 microservices on Amazon EKS shipped with GitOps; 51-second database failover in a live DR drill; open to DevOps, DevSecOps and Cloud Infrastructure roles"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=39D98A&center=true&vCenter=true&width=700&lines=Cloud+Infrastructure+%26+DevOps+Engineer+%C2%B7+AWS+Golden+Jacket;95%2C000+requests+a+day+at+launch%2C+zero+application+5xx;12+microservices+on+Amazon+EKS%2C+shipped+with+GitOps;51-second+database+failover+in+a+live+DR+drill;Platform+security+in+public%3A+signed%2C+policed%2C+tested;Open+to+DevOps%2C+DevSecOps+%26+Cloud+Infrastructure+roles" alt="Cloud Infrastructure and DevOps Engineer and AWS Golden Jacket holder; 95,000 requests a day at launch with zero application 5xx errors; 12 microservices on Amazon EKS shipped with GitOps; 51-second database failover in a live DR drill; platform security built in public: signed, policed and tested; open to DevOps, DevSecOps and Cloud Infrastructure roles"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTQgOWg0djExSDR6TTYgMy41YTIuMjUgMi4yNSAwIDEgMSAwIDQuNSAyLjI1IDIuMjUgMCAwIDEgMC00LjV6TTEwIDloMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIwaC00di00LjhjMC0xLjE1LS4wMi0yLjYyLTEuNi0yLjYyLTEuNiAwLTEuODUgMS4yNS0xLjg1IDIuNTRWMjBIMTB6Ii8+PC9zdmc+)](https://www.linkedin.com/in/nicanor-kyamba-36b362158/)
 [![Credly](https://img.shields.io/badge/Credly_·_34_badges-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTEyIDJsMi40IDEuOCAzLS4xLjkgMi45IDIuNCAxLjgtMSAyLjggMSAyLjgtMi40IDEuOC0uOSAyLjktMy0uMUwxMiAyMC40bC0yLjQtMS44LTMgLjEtLjktMi45LTIuNC0xLjggMS0yLjgtMS0yLjggMi40LTEuOC45LTIuOSAzIC4xek0xMC42IDE0LjZsLTIuNS0yLjUtMS40IDEuNCAzLjkgMy45IDYuOC02LjgtMS40LTEuNHoiLz48L3N2Zz4=)](https://www.credly.com/users/nicanor-kyamba)
@@ -10,15 +10,17 @@
 
 </div>
 
-## `$ cat about.md`
+<img src="assets/sections/01-about.svg" alt="01 About: who I am, what I bring" width="100%"/>
 
 I'm a **Cloud Infrastructure & DevOps Engineer** at [Kitsilano Technologies](https://kitstek.com), an AWS Advanced Partner in Nairobi, and an **AWS Golden Jacket** holder (all 12 active AWS certifications). I lead production platforms, from Kubernetes and GitOps to Terraform, security and cost, for products and clients across East Africa, and I write a lot of the software that runs on them: multi-tenant AI products, a video-streaming service, recruitment tooling.
+
+Outside client work I build **[platform security in public](https://github.com/NICANORKYAMBA/helm-platform-charts)**: signed supply chain, policy as code, secrets, runtime detection, disaster recovery and CIS compliance on Kubernetes, each one tested and documented.
 
 What people get when they work with me: infrastructure that matches what's in git, security that pages on real threats, recovery targets that are written down and designed for, and documentation good enough to hand over.
 
 <img src="assets/impact.svg" alt="95,000 requests a day at launch with zero application 5xx errors; 417 AWS resources in Terraform at zero drift; 12 microservices on EKS shipped with GitOps; 51-second database failover in a live DR drill." width="100%"/>
 
-## `$ ls ~/work --flagship`
+<img src="assets/sections/02-flagship.svg" alt="02 Flagship work: production platforms I led" width="100%"/>
 
 ### ☸️ DukQa · production platform on Amazon EKS
 
@@ -68,7 +70,24 @@ Businesses train an AI agent on their own documents and websites, embed it on th
 
 `Next.js` `TypeScript` `Amazon Bedrock` `LangChain` `Pinecone` `Firebase` `Cypress`
 
-## `$ ls ~/work --selected`
+<img src="assets/sections/03-open-source.svg" alt="03 Open source: platform security, built in public" width="100%"/>
+
+### 🛡️ helm-platform-charts · platform security, end to end
+
+> **Repo** [NICANORKYAMBA/helm-platform-charts](https://github.com/NICANORKYAMBA/helm-platform-charts) · **Docs** [20 chapters](https://github.com/NICANORKYAMBA/helm-platform-charts/tree/main/docs) · **Releases** 7 signed, v0.1.0 to v0.3.1
+
+A Kubernetes platform built the way a regulated company would run it, and written up so someone else can learn it and take it over. Helm library and service charts deployed by Argo CD, then eight security and operations layers on top. Each layer has its own chapter, runbooks, and tests that run against a live cluster.
+
+<img src="assets/platform-security.svg" alt="helm-platform-charts: 20 chapters, 14 test suites, 7 signed releases. 13 Supply chain: Trivy, SBOM, cosign, SLSA provenance. 14 Policy as code: Kyverno admits only signed images. 15 Secrets: Vault to External Secrets, none in git. 16 In-cluster CI: Tekton, Harbor, Tekton Chains signing. 17 Observability: Prometheus, Grafana, SLOs and error budgets. 18 Runtime security: Falco detections and incident runbooks. 19 Backup and DR: Velero, etcd, tested restore drills. 20 Compliance: CIS benchmark, audit log, encryption at rest." width="100%"/>
+
+- **Only signed images run:** CI scans each image, generates an SBOM, signs it with cosign and attaches SLSA provenance. Kyverno refuses anything else at admission
+- **Secrets stay out of git:** Vault is the source, and External Secrets delivers them to the workloads that need them
+- **CIS Kubernetes Benchmark FAILs from 15 to 2**, both recorded as exceptions with an owner, evidence and a review date. Secrets encrypted at rest in etcd, and the API audit log tuned to 83% less noise
+- **Recovery that's proven, not assumed:** etcd and Harbor restores are checked by their own test suites after every drill
+
+`Helm` `Argo CD` `Kyverno` `Vault` `Tekton` `Harbor` `Falco` `Velero` `kube-bench`
+
+<img src="assets/sections/04-selected.svg" alt="04 Selected work: more from production" width="100%"/>
 
 <img src="assets/selected-work.svg" alt="Selected work: NW Plus TV, African video streaming with 970+ commits; Ajirii, AI recruitment platform; org-scale security with GuardDuty detection across 4 accounts and 4-layer tag enforcement; SAP on AWS operations and FinOps; solution architecture and pre-sales; web and internal tools." width="100%"/>
 
@@ -154,9 +173,8 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 - **Kitstek website:** Next.js 16 App Router marketing site with SEO structure and audit, deployed on AWS Amplify (60 of 62 commits)
 - **Kitsilano HRMS:** leave management for the whole company, with accrual by cron, role-based access, approvals and email notifications, on AWS Lightsail
-- **CKAD lab repository:** structured labs and a microservices practice app for the Certified Kubernetes Application Developer exam
 
-`Next.js 16` `Tailwind` `PHP 8` `MariaDB` `Lightsail` `kubectl`
+`Next.js 16` `Tailwind` `PHP 8` `MariaDB` `Lightsail`
 
 </td>
 </tr>
@@ -166,11 +184,11 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 <sub>Client work is described without client names or internal details. Happy to walk through any of it in conversation.</sub>
 
-## `$ cat principles.md`
+<img src="assets/sections/05-principles.svg" alt="05 Principles: how I work" width="100%"/>
 
 <img src="assets/principles.svg" alt="Principles: 01 Git is the source of truth: if it runs in production, it is in Terraform or GitOps, and drift is found and closed. 02 Design for the recovery target: agree RTO and RPO first; backups, regions and runbooks follow. 03 Alerts must mean something: a page is a real threat or a real outage, never routine admin work. 04 Cost is a feature: Graviton, right-sizing, lifecycle rules, budgets and anomaly detection by default. 05 Leave it documented: runbooks, RCAs, DR positions and handovers that let someone else take over." width="100%"/>
 
-## `$ cat certifications.yml`
+<img src="assets/sections/06-certifications.svg" alt="06 Certifications: AWS Golden Jacket, Google Cloud, CNCF" width="100%"/>
 
 <img src="assets/golden-jacket.png" alt="AWS Golden Jacket, awarded December 2026: all 12 active AWS certifications held at the same time. Professional: Solutions Architect, DevOps Engineer, Generative AI Developer. Specialty: Security, Advanced Networking. Associate: Solutions Architect, Developer, CloudOps Engineer, Data Engineer, Machine Learning Engineer. Foundational: Cloud Practitioner, AI Practitioner." width="100%"/>
 
@@ -178,7 +196,7 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 <div align="center"><sub>Verify every badge on <a href="https://www.credly.com/users/nicanor-kyamba">Credly</a>.</sub></div>
 
-## `$ which --all tools`
+<img src="assets/sections/07-tools.svg" alt="07 Toolbox: what I use every day" width="100%"/>
 
 <div align="center">
 
@@ -193,6 +211,8 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 <img src="https://img.shields.io/badge/Kubernetes-0b110d?style=for-the-badge&logo=kubernetes&logoColor=39d98a" alt="Kubernetes"/>
 <img src="https://img.shields.io/badge/ArgoCD-0b110d?style=for-the-badge&logo=argo&logoColor=39d98a" alt="ArgoCD"/>
 <img src="https://img.shields.io/badge/Helm-0b110d?style=for-the-badge&logo=helm&logoColor=39d98a" alt="Helm"/>
+<img src="https://img.shields.io/badge/Tekton-0b110d?style=for-the-badge&logo=tekton&logoColor=39d98a" alt="Tekton"/>
+<img src="https://img.shields.io/badge/Harbor-0b110d?style=for-the-badge&logo=harbor&logoColor=39d98a" alt="Harbor"/>
 <img src="https://img.shields.io/badge/Docker-0b110d?style=for-the-badge&logo=docker&logoColor=39d98a" alt="Docker"/>
 <img src="https://img.shields.io/badge/GitHub_Actions-0b110d?style=for-the-badge&logo=githubactions&logoColor=39d98a" alt="GitHub Actions"/>
 <img src="https://img.shields.io/badge/Linux-0b110d?style=for-the-badge&logo=linux&logoColor=39d98a" alt="Linux"/>
@@ -201,6 +221,12 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 <img src="https://img.shields.io/badge/Datadog-0b110d?style=for-the-badge&logo=datadog&logoColor=39d98a" alt="Datadog"/>
 <img src="https://img.shields.io/badge/CloudWatch-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTYuNSAxOWE0LjUgNC41IDAgMCAxLS44LTguOTNBNiA2IDAgMCAxIDE3LjMgOC42IDQuNSA0LjUgMCAwIDEgMTcuNSAxOWgtMTF6Ii8+PC9zdmc+" alt="CloudWatch"/>
 <img src="https://img.shields.io/badge/Prometheus-0b110d?style=for-the-badge&logo=prometheus&logoColor=39d98a" alt="Prometheus"/>
+<img src="https://img.shields.io/badge/Grafana-0b110d?style=for-the-badge&logo=grafana&logoColor=39d98a" alt="Grafana"/>
+<img src="https://img.shields.io/badge/Vault-0b110d?style=for-the-badge&logo=vault&logoColor=39d98a" alt="Vault"/>
+<img src="https://img.shields.io/badge/Kyverno-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTEyIDJsOCAzdjZjMCA1LTMuNCA5LjQtOCAxMS00LjYtMS42LTgtNi04LTExVjV6bS0xLjIgMTMuNGw1LjctNS43LTEuNC0xLjQtNC4zIDQuMy0yLjEtMi4xLTEuNCAxLjR6Ii8+PC9zdmc+" alt="Kyverno"/>
+<img src="https://img.shields.io/badge/Sigstore_cosign-0b110d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZDk4YSIgZD0iTTEyIDJsOCAzdjZjMCA1LTMuNCA5LjQtOCAxMS00LjYtMS42LTgtNi04LTExVjV6bS0xLjIgMTMuNGw1LjctNS43LTEuNC0xLjQtNC4zIDQuMy0yLjEtMi4xLTEuNCAxLjR6Ii8+PC9zdmc+" alt="Sigstore cosign"/>
+<img src="https://img.shields.io/badge/Trivy-0b110d?style=for-the-badge&logo=trivy&logoColor=39d98a" alt="Trivy"/>
+<img src="https://img.shields.io/badge/Falco-0b110d?style=for-the-badge&logo=falco&logoColor=39d98a" alt="Falco"/>
 <img src="https://img.shields.io/badge/RabbitMQ-0b110d?style=for-the-badge&logo=rabbitmq&logoColor=39d98a" alt="RabbitMQ"/>
 <img src="https://img.shields.io/badge/Kali_Linux-0b110d?style=for-the-badge&logo=kalilinux&logoColor=39d98a" alt="Kali Linux"/>
 
@@ -218,11 +244,11 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 </div>
 
-## `$ git log --career`
+<img src="assets/sections/08-career.svg" alt="08 Career: work, learning, milestones" width="100%"/>
 
-<img src="assets/career.svg" alt="Career timeline. Work: Cloud Infrastructure and DevOps Engineer at Kitsilano Technologies (AWS Advanced Partner, Nairobi) since January 2025; Full-Stack Engineer at NW Plus TV, June 2024 to July 2026. Learning: Bachelor of Technology in Surveying Technology, Technical University of Kenya, completed November 2022; ALX Software Engineering programme 2022 to 2023; HNG12 internship (DevOps and backend) January to February 2025; BSc Computer Science at the University of the People since January 2026. Milestones: first AWS certification October 2023; AWS Solutions Architect Professional and Google Cloud Professional Cloud Architect December 2025; all 12 AWS certifications June 2026. Now: preparing for CKAD, writing about the road to 12 AWS certifications, studying computer science." width="100%"/>
+<img src="assets/career.svg" alt="Career timeline. Work: Cloud Infrastructure and DevOps Engineer at Kitsilano Technologies (AWS Advanced Partner, Nairobi) since January 2025; Full-Stack Engineer at NW Plus TV, June 2024 to July 2026. Learning: Bachelor of Technology in Surveying Technology, Technical University of Kenya, completed November 2022; ALX Software Engineering programme 2022 to 2023; HNG12 internship (DevOps and backend) January to February 2025; BSc Computer Science at the University of the People since January 2026. Milestones: first AWS certification October 2023; AWS Solutions Architect Professional and Google Cloud Professional Cloud Architect December 2025; all 12 AWS certifications June 2026. Now: building platform security in public, open to DevOps, DevSecOps and Cloud roles, studying computer science." width="100%"/>
 
-## `$ gh stats`
+<img src="assets/sections/09-activity.svg" alt="09 GitHub activity: public contributions" width="100%"/>
 
 <div align="center">
 
@@ -232,7 +258,7 @@ Recruiters post jobs, upload CVs in bulk and get extracted, scored and optionall
 
 </div>
 
-## `$ ./contact.sh`
+<img src="assets/sections/10-contact.svg" alt="10 Contact: let's build something" width="100%"/>
 
 <div align="center">
 
