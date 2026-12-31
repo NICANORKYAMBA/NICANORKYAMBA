@@ -7,7 +7,7 @@ Numbers come from the repo itself (chapters, test suites, release tags); update 
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-STATS = "21 CHAPTERS · 15 TEST SUITES · 7 SIGNED RELEASES"
+STATS = "21 CHAPTERS · 15 TEST SUITES · 5 SIGNED RELEASES"
 LAYERS = [
     ("13", "Supply chain", "Trivy · SBOM · cosign", "SLSA provenance"),
     ("14", "Policy as code", "Kyverno: only signed", "images are admitted"),
