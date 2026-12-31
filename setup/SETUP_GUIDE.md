@@ -27,13 +27,14 @@ What it gives you:
 | Qt apps | Kali-Green-Dark palette, Papirus-Dark icons |
 | Icons / cursor | Papirus-Dark / Bibata-Modern-Classic |
 | Wallpaper | `Pictures/wallpapers/darkmint-kali-net.jpg` (desktop + lock screen) |
-| Effects | picom: rounded corners, blur, shadows, fades (`fx-on` / `fx-off`) |
+| Effects | picom: rounded corners, blur, shadows, fades; windows grow in on open, shrink out on close and glide on resize; unfocused windows dimmed 8% (`inactive-dim` in `picom.conf`, 0 turns it off) (`fx-on` / `fx-off`) |
+| Second monitor | A matching panel on `HDMI-A-0` (panel-2): window list of that screen only (`docklike-23.rc`, `onlyDisplayScreen`) and the clock. A different output name on another machine: change `/panels/panel-2/output-name` |
 | Dashboard | conky: clock, CPU/temp, RAM, disk, Wi-Fi, VPN, Docker, K8s, AWS |
 | Terminals | DarkMint Neon scheme in qterminal + Alacritty, Nerd Fonts; DarkMint welcome banner and prompt colors (`DARKMINT_BANNER=classic` / `DARKMINT_PROMPT=classic` restore the originals) |
 | Notifications | `DarkMint-Notify` theme |
 | Launcher | Rofi on **Super+Space** (apps / windows / ssh / run, Tab to switch) |
 | Shell tools | `ls`→eza icons, `cat`→bat, fzf on Ctrl+R / Ctrl+T, `z` (zoxide), `ff` (fastfetch) — `~/.config/zsh/darkmint-tools.zsh` |
-| Screensaver | DarkMint Matrix (glmatrix), then lock screen |
+| Screensaver | DarkMint Matrix (glmatrix), then lock screen. An xfce4-screensaver upgrade can drop its entry from `~/.local/share/applications/screensavers/`; `fx-on` puts it back at login |
 | Boot | DarkMint GRUB theme with green Kali / Windows / UEFI icons and a draining countdown bar; Kali Plymouth splash on black with a breathing green glow (`~/.local/share/darkmint-boot/`, installed by `darkmint-boot-setup`) |
 | Privacy | Hardware privacy key + **Ctrl+Alt+P** shield (dim, mute notifications, hide dashboard); **Ctrl+Alt+U** Windows disguise via kali-undercover |
 | Lock screen | Unlock dialog styled in `gtk.css` by its GTK widget names (`#content_frame`, `#prompt_entry`, `#login_button`, `#panel_window`); green dragon avatar in `~/.face` |
